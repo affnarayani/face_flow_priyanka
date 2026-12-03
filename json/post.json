@@ -1,14 +1,14 @@
 {
-    "title": "Online identity theft - distinguishing it from regular fraud",
-    "p1": "Someone steals $200 from your account. That's fraud. But what if someone steals your identity and uses it to open an entirely new bank account in your name?\n\nThe difference is bigger than most people realize.",
-    "p2": "A common misconception is that online identity theft and regular fraud mean the same thing. They don't.\n\nRegular fraud involves deception to obtain money, goods, or services illegally. Online identity theft goes a step further: someone steals your personal information, such as your name, Social Security number, passwords, or banking details, and uses it to impersonate you.\n\nHere's the surprising part: You might not lose a single dollar initially. The damage could appear months later when someone takes out a loan, opens a credit card, or creates accounts using your identity.",
-    "p3": "Think of it this way: Fraud targets your money or transactions. Identity theft targets who you are, often to commit further fraud.\n\nA practical safeguard? Don't just monitor bank transactions. Regularly review your credit reports, enable multi-factor authentication, use unique passwords, and investigate unfamiliar accounts or credit inquiries.\n\nProtecting your money is essential. Protecting the information that represents you is equally important.",
-    "conclusion": "Here's a question worth considering: If someone used your personal information to open a loan without your knowledge, would you immediately recognize it as identity theft, or would you initially think it was ordinary financial fraud?",
+    "title": "The most litigated electronic-evidence certificate in Indian courts",
+    "p1": "A WhatsApp screenshot can look convincing. A CCTV recording can capture everything. An email can expose an entire conversation.\n\nBut can any of these actually be used as evidence in an Indian court?\n\nNot necessarily. And the reason often comes down to one certificate.",
+    "p2": "For years, Section 65B of the Indian Evidence Act, 1872, became one of the most debated provisions in electronic-evidence cases.\n\nWhy? Because producing a digital record and legally proving it are two different things.\n\nA screenshot or copied video may need a certificate explaining where it came from, how it was produced, and whether the system generating it was operating properly.",
+    "p3": "Here is the twist: India's new Bharatiya Sakshya Adhiniyam, effective from 1 July 2024, carries this requirement forward under Section 63.\n\nThe certificate must identify the electronic record, provide relevant device details, and address the required technical conditions. The prescribed format also involves Part A and Part B, including certification by an expert.\n\nA practical lesson: Never assume that simply saving a screenshot, email, call recording, or CCTV clip makes it courtroom-ready. Preserve the original source and consider the applicable certificate requirements before presenting a digital copy as evidence.",
+    "conclusion": "What do you think: Should electronic evidence be rejected when the required certificate is missing, even if the digital record appears genuine? Share your perspective.",
     "keywords": [
-        "OnlineIdentityTheft",
-        "CyberFraud",
-        "DigitalSecurity",
-        "IdentityProtection",
-        "CyberAwareness"
+        "ElectronicEvidence",
+        "Section65B",
+        "Section63BSA",
+        "IndianLaw",
+        "DigitalEvidence"
     ]
 }
