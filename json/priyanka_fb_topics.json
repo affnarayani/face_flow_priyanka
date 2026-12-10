@@ -954,7 +954,10 @@
         "posted": true
     },
     {
-        "topic": "Right to disconnect after work hours - is there any legal basis in India"
+        "topic": "Right to disconnect after work hours - is there any legal basis in India",
+        "content_generated": true,
+        "image_generated": false,
+        "posted": false
     },
     {
         "topic": "Filing a caveat - protecting your client before the other side moves"
