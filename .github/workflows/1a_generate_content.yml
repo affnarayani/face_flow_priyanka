@@ -2,8 +2,8 @@ name: 1A. Generate Content
 
 on:
   schedule:
-    - cron: '46 19 * * *'
-    - cron: '1 22 * * *'
+    - cron: '57 16 * * *'
+    - cron: '44 11 * * *'
   workflow_dispatch:
 
 env:
