@@ -216,15 +216,23 @@ def run():
         time.sleep(random.randint(6, 12))
 
         print("[STEP] Locating 'AI label off' button...", flush=True)
-        resolve_locator(page, PLATFORM, "facebook_ai_label_off_button", "AI label off button").click()
-        time.sleep(random.randint(3, 6))
+        ai_label_off_btn = resolve_locator(page, PLATFORM, "facebook_ai_label_off_button", "AI label off button", optional=True)
+        if ai_label_off_btn is not None:
+            ai_label_off_btn.click()
+            time.sleep(random.randint(3, 6))
+        else:
+            print("[INFO] 'AI label off' button not found; proceeding directly to switch.", flush=True)
 
         print("[STEP] Toggling 'Add AI label' switch...", flush=True)
         resolve_locator(page, PLATFORM, "facebook_add_ai_label_switch", "Add AI label switch").click()
         time.sleep(random.randint(3, 6))
 
         print("[STEP] Confirming with 'Got it' button...", flush=True)
-        resolve_locator(page, PLATFORM, "facebook_got_it_button", "Got it button").click()
+        got_it_btn = resolve_locator(page, PLATFORM, "facebook_got_it_button", "Got it button", optional=True)
+        if got_it_btn is not None:
+            got_it_btn.click()
+        else:
+            print("[INFO] 'Got it' button not found; skipping.", flush=True)
         time.sleep(random.randint(3, 6))
 
         print("[STEP] Locating textarea and typing post...", flush=True)
@@ -247,11 +255,13 @@ def run():
         print("[STEP] Clicking Post...", flush=True)
         time.sleep(random.randint(8, 15))
 
-        btn = resolve_locator(page, PLATFORM, "facebook_not_now_button", "Dismiss Post Post layout prompt")
-        if btn.count():
+        btn = resolve_locator(page, PLATFORM, "facebook_not_now_button", "Dismiss Post Post layout prompt", optional=True)
+        if btn is not None and btn.count():
             btn.first.click()
             print("[STEP] Dismissed Post Post layout prompt...", flush=True)
             time.sleep(random.randint(4, 8))
+        else:
+            print("[INFO] 'Not now' button not found; skipping.", flush=True)
 
         print("✅ Posted successfully to Facebook Feed!", flush=True)
 

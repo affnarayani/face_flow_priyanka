@@ -14,9 +14,13 @@ facebook_ai_label_off_button = page.get_by_role("button", name="AI label off")
 
 facebook_add_ai_label_switch = page.get_by_role("switch", name="Add AI label")
 
+facebook_add_ai_label_switch = page.getByRole('switch', { name: 'Add AI label' }).getByLabel('Add AI label')
+
 facebook_got_it_button = page.get_by_role("button", name="Got it")
 
 facebook_post_paragraph = page.get_by_role("paragraph")
+
+facebook_photo_video_button = page.get_by_role("button", name="Add photos or videos or drag")
 
 facebook_photo_video_button = page.get_by_role("button", name="Photo/video", exact=True)
 
